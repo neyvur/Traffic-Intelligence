@@ -1,8 +1,40 @@
 # 🚦 Traffic Video Analysis System
 
-Automatic traffic event detection and accident-risk estimation for fixed CCTV cameras. 
+# Traffic Intelligence
+### AI-Powered Traffic Monitoring & Road Safety Analytics
 
-The system processes a road video and returns a list of detected events with accurate start/end timestamps, plus a per-frame accident-risk score (bonus task).
+Traffic Intelligence is a computer vision-based traffic monitoring system designed to analyze road activity, track vehicles, identify traffic violations, and detect potentially dangerous traffic situations from video footage.
+
+Built with Python, YOLOv8, ByteTrack, and OpenCV, the system combines object detection, multi-object tracking, trajectory analysis, and rule-based event detection into a modular processing pipeline.
+
+### Key Features
+
+- **Vehicle & Object Detection** — Detects vehicles, pedestrians, traffic lights, and other supported road objects using YOLOv8.
+- **Multi-Object Tracking** — Tracks detected objects across video frames using ByteTrack.
+- **Trajectory Analysis** — Maintains object movement histories and analyzes motion patterns.
+- **Traffic Violation Detection** — Identifies selected violations, including wrong-way driving, red-light violations, stop-line violations, and illegal turns.
+- **Road Event Analysis** — Detects potentially dangerous situations, near-misses, congestion, and other configured traffic events.
+- **Risk Assessment** — Calculates heuristic risk scores based on detected events.
+- **Video Annotation** — Generates processed videos with detection boxes, tracking IDs, and event information.
+- **REST API** — Provides video processing capabilities through a FastAPI backend.
+
+### Technology Stack
+
+- Python
+- YOLOv8 (Ultralytics)
+- OpenCV
+- ByteTrack
+- NumPy
+- FastAPI
+- Docker
+
+### Project Architecture
+
+The system follows a modular architecture that separates object detection, tracking, trajectory analysis, traffic rule evaluation, event detection, and risk assessment.
+
+### Project Status
+
+An actively developing computer vision prototype. Detection capabilities and risk assessment methods require further validation against annotated traffic datasets before production deployment.
 
 ---
 
